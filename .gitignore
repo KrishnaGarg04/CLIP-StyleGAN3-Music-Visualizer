@@ -16,4 +16,4 @@ dataset/
 coco_dataset/
 
 .vscode/
-.idea/
+.idea/.DS_Store
