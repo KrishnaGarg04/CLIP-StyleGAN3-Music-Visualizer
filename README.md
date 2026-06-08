@@ -9,7 +9,18 @@ Generating text-conditioned, music-synchronized facial visualizations using CLIP
   <img src="https://img.shields.io/badge/OpenCLIP-Multimodal-orange">
 </p>
 
+## 🎬 Demo
+
+### Prompt: Vampire Gothic Red Highlights
+**Track:** Better Now — Post Malone
+
+<p align="center">
+  <img src="screenshots/vampire.gif" width="850">
+</p>
+
 ---
+
+## 📖 Overview
 
 ## 📖 Overview
 
